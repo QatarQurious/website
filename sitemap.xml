@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://qatarqurious.com/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://qatarqurious.com/thumbs/ep1.jpg</video:thumbnail_loc>
+      <video:title>Where Does Qatar&#x27;s Tap Water Come From?</video:title>
+      <video:description>Almost all of Qatar&#x27;s tap water starts in the sea. It is desalinated, stored in giant reservoirs holding about five days of supply, and carried through more than 11,000 km of pipes.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/men6WHLrRyc</video:player_loc>
+      <video:publication_date>2026-11-24T18:30:00+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://qatarqurious.com/thumbs/ep2.jpg</video:thumbnail_loc>
+      <video:title>How Does Qatar Keep Cool?</video:title>
+      <video:description>Parts of Qatar are cooled by district cooling: chilled water from central plants piped through buildings in a closed loop. Official figures say it can use 30–40% less energy than conventional air conditioning; 71 plants were running in 2024.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/fDsyXvcX5ns</video:player_loc>
+      <video:publication_date>2026-11-27T18:30:00+03:00</video:publication_date>
+    </video:video>
+  </url>
+</urlset>
