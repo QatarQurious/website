@@ -1,0 +1,77 @@
+{
+  "episodes": [
+    {
+      "n": "EP1",
+      "id": "ep1",
+      "title": "Where does Qatar's tap water come from?",
+      "youtube_title": "Where Does Qatar's Tap Water Come From?",
+      "youtube_id": "men6WHLrRyc",
+      "date": "Tue 24 Nov 2026",
+      "published": "2026-11-24T18:30:00+03:00",
+      "summary": "Almost all of Qatar's tap water starts in the sea. It is desalinated, stored in giant reservoirs holding about five days of supply, and carried through more than 11,000 km of pipes.",
+      "transcript": [
+        "Qatar has no rivers, and almost no rain. So where does your tap water come from?",
+        "Almost all of it starts right here… in the sea.",
+        "For decades, Qatar has boiled seawater. Catch the steam, cool it down, and you get fresh water.",
+        "Newer plants push seawater through membranes, at high pressure. Water squeezes through. The salt stays behind.",
+        "Both use a lot of energy, and the salty leftover goes back into the Gulf.",
+        "Then it's stored in giant reservoirs, enough for about five days of water, for the whole country.",
+        "More than eleven thousand kilometres of pipes carry it to your building, and up to your tap.",
+        "Now, keeping a whole city cool? That's a different kind of water. Next time, on Qatar Qurious: how Qatar keeps cool."
+      ],
+      "tradeoff": "Both ways of making fresh water use a lot of energy, and the salty leftover (brine) goes back into the Gulf.",
+      "sources": [
+        "KAHRAMAA",
+        "Qatar University review, Frontiers in Marine Science (2022)",
+        "Al Jazeera (2026)",
+        "The Peninsula (2025, 2026)"
+      ],
+      "checked": "22 Nov 2026"
+    },
+    {
+      "n": "EP2",
+      "id": "ep2",
+      "title": "How does Qatar keep cool?",
+      "youtube_title": "How Does Qatar Keep Cool?",
+      "youtube_id": "fDsyXvcX5ns",
+      "date": "Fri 27 Nov 2026",
+      "published": "2026-11-27T18:30:00+03:00",
+      "summary": "Parts of Qatar are cooled by district cooling: chilled water from central plants piped through buildings in a closed loop. Official figures say it can use 30–40% less energy than conventional air conditioning; 71 plants were running in 2024.",
+      "transcript": [
+        "In some parts of Qatar… the cold in your building doesn't start in your building.",
+        "Chilled water from a central plant is piped in, soaks up the heat… and goes round again.",
+        "In West Bay and on The Pearl, the cold comes from Qatar Cool… the country's biggest district cooling provider.",
+        "Official figures say it can use thirty to forty percent less energy than conventional air conditioning.",
+        "In 2024, seventy-one of these plants were running across Qatar.",
+        "Lusail's network alone runs for more than a hundred and twenty kilometres… and holds the Guinness World Record as the world's largest.",
+        "The catch: it still needs electricity, and lots of water. In 2024, just over half of its top-up water was recycled… and nearly a third was fresh water.",
+        "Speaking of cool… next time on Qatar Qurious: can a taxi in Doha really drive itself?"
+      ],
+      "tradeoff": "District cooling still needs electricity and a lot of water. In 2024 just over half of its top-up water was recycled, and nearly a third was fresh water.",
+      "sources": [
+        "National Planning Council, District Cooling Statistics 2024",
+        "KAHRAMAA (2023)",
+        "Guinness World Records (2025)",
+        "Qatari Diar, via QNA (2026)"
+      ],
+      "checked": "22 Nov 2026"
+    }
+  ],
+  "coming": [
+    {
+      "n": "EP3",
+      "title": "Can a taxi in Doha drive itself?",
+      "date": "Tue 1 Dec"
+    },
+    {
+      "n": "EP4",
+      "title": "What's changing on your number plate?",
+      "date": "Fri 4 Dec"
+    },
+    {
+      "n": "EP5",
+      "title": "How does the desert grow a rose?",
+      "date": "Tue 8 Dec"
+    }
+  ]
+}

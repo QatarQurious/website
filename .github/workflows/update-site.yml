@@ -1,0 +1,48 @@
+name: Update site and notify search engines
+
+# Edit episodes.json (or the build script) and push. This workflow then:
+#  1. rebuilds index.html, sitemap.xml and llms.txt from episodes.json
+#  2. commits them to main (GitHub Pages deploys that commit)
+#  3. waits until the new sitemap is live
+#  4. notifies Bing, Yandex, Naver, Seznam and Yep via IndexNow
+# Google needs no ping: it rereads the submitted sitemap and its lastmod.
+on:
+  push:
+    branches: [main]
+    paths: [episodes.json, tools/build.py, .github/workflows/update-site.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: update-site
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build
+        run: python3 tools/build.py
+      - name: Commit generated files
+        run: |
+          git config user.name "qatarqurious-bot"
+          git config user.email "hello@qatarqurious.com"
+          git add index.html sitemap.xml llms.txt
+          if git diff --cached --quiet; then echo "Nothing changed"; else git commit -m "Rebuild site from episodes.json" && git push; fi
+      - name: Wait for GitHub Pages to serve the new sitemap
+        run: |
+          want=$(grep -o '<lastmod>[^<]*' sitemap.xml | head -1)
+          for i in $(seq 1 20); do
+            live=$(curl -fsSL "https://qatarqurious.com/sitemap.xml?nocache=$RANDOM" | grep -o '<lastmod>[^<]*' | head -1 || true)
+            [ "$live" = "$want" ] && echo "live: $live" && exit 0
+            sleep 30
+          done
+          echo "Sitemap not updated after 10 minutes; notifying anyway."
+      - name: Notify IndexNow
+        run: |
+          key=$(ls | grep -E '^[0-9a-f]{32}\.txt$' | head -1 | sed 's/\.txt$//')
+          body=$(printf '{"host":"qatarqurious.com","key":"%s","keyLocation":"https://qatarqurious.com/%s.txt","urlList":["https://qatarqurious.com/","https://qatarqurious.com/sitemap.xml","https://qatarqurious.com/llms.txt"]}' "$key" "$key")
+          code=$(curl -s -o /tmp/r -w '%{http_code}' -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json; charset=utf-8' -d "$body")
+          echo "IndexNow HTTP $code"; cat /tmp/r || true
+          case "$code" in 200|202) ;; *) exit 1;; esac
