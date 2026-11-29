@@ -301,6 +301,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   section{padding:72px 0}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+
+.player .poster .play{left:50%;top:50%;bottom:auto;transform:translate(-50%,-50%);width:64px;height:64px;padding:0;justify-content:center;border-radius:50%;font-size:0;gap:0;background:rgba(119,0,29,.78);box-shadow:0 6px 18px rgba(0,0,0,.25);transition:transform .15s,background .15s}
+.player .poster .play::before{content:"";margin-left:5px;border-left:20px solid #fff;border-top:12px solid transparent;border-bottom:12px solid transparent}
+.player .poster:hover .play{background:var(--maroon);transform:translate(-50%,-50%) scale(1.08)}
 </style>
 </head>
 <body>
