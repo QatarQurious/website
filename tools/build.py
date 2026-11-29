@@ -54,7 +54,8 @@ for i, e in enumerate(EPS):
     img = (f'<img src="{t}" width="540" height="960"' if t.startswith("/") else
            f'<img src="{t}"') + f' alt="{E(e["title"])}, Qatar Qurious episode thumbnail" loading="lazy">'
     panels.append(f'''<article class="ep-panel" id="{e["id"]}" role="tabpanel" aria-labelledby="tab-{e["id"]}"{'' if i == 0 else ' hidden'}>
-  <div class="player"><a class="poster" href="https://www.youtube.com/shorts/{yt}" rel="noopener" data-yt="{yt}" aria-label="Play {E(e["title"])}">{img}<span class="play">▶ Play</span></a></div>
+  <div class="media"><div class="player"><a class="poster" href="https://www.youtube.com/shorts/{yt}" rel="noopener" data-yt="{yt}" aria-label="Play {E(e["title"])}">{img}<span class="play">▶ Play</span></a></div>
+    <a class="sub" href="https://www.youtube.com/@QatarQurious?sub_confirmation=1" rel="noopener" target="_blank">Subscribe on YouTube</a></div>
   <div class="ep-meta">
     <h3>{E(e["title"])}</h3>
     <div class="date">{e["n"]} · Released {e["date"]}</div>
