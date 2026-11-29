@@ -169,10 +169,10 @@ section h2{font-size:clamp(28px,4vw,40px);color:var(--maroon);margin:12px 0 20px
 
 /* nav */
 header.nav{position:sticky;top:0;z-index:20;background:rgba(254,251,247,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-header.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+header.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:80px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-.brand svg{width:40px;height:34px}
-.word{font:700 20px/1 Poppins,sans-serif}
+.brand svg{width:58px;height:50px}
+.word{font:700 24px/1 Poppins,sans-serif}
 .word .q{color:var(--maroon)} .word .g{color:var(--gold)}
 nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
 nav a{text-decoration:none;color:var(--ink);font-weight:500;font-size:15px}
@@ -191,7 +191,7 @@ nav a:hover{color:var(--maroon)}
 .btn.solid:hover{background:var(--maroon-dk);border-color:var(--maroon-dk)}
 .btn.ghost{background:transparent;color:var(--maroon)}
 .btn.ghost:hover{background:#fff}
-.eyes{position:relative;justify-self:center;width:100%;max-width:400px}
+.eyes{position:relative;justify-self:center;width:100%;max-width:300px}
 .eyes svg{width:100%;height:auto;overflow:visible}
 .eyes .hint{position:absolute;bottom:-6px;right:0;font:500 12px/1 'JetBrains Mono',monospace;color:var(--muted)}
 .strip{display:flex;gap:28px;flex-wrap:wrap;margin-top:44px;padding-top:22px;border-top:1px dashed var(--line);font-size:14px;color:var(--muted)}
@@ -265,32 +265,32 @@ nav a:hover{color:var(--maroon)}
 .card p{margin:0 0 12px}
 
 /* contact */
-.contact{background:var(--maroon);color:#fff;border:0}
-.contact h2{color:#fff}
-.contact .lede{color:#F3D9DF}
+.contact{position:relative;background:#E0B15A;color:var(--ink);border:0}.contact::before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");opacity:.22;mix-blend-mode:multiply;pointer-events:none}.contact .wrap{position:relative}
+.contact h2{color:var(--maroon)}
+.contact .lede{color:#3A2328}
 .contact .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;margin-top:36px}
 form label{display:block;font-weight:600;font-size:14px;margin:0 0 6px}
 form input,form textarea{width:100%;font:inherit;padding:12px 14px;border-radius:10px;border:0;margin-bottom:16px;color:var(--ink)}
 form textarea{min-height:110px;resize:vertical}
-.contact .btn.solid{background:var(--gold);border-color:var(--gold);color:var(--ink)}
-.contact .btn.solid:hover{background:#fff;border-color:#fff}
-.note{font-size:13.5px;color:#F3D9DF;margin-top:10px}
-.links a{display:flex;justify-content:space-between;align-items:center;color:#fff;text-decoration:none;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.2);font-weight:600}
-.links a:hover{color:var(--gold)}
-.mail{font:600 15px 'JetBrains Mono',monospace;color:var(--gold)}
+.contact .btn.solid{background:var(--maroon);border-color:var(--maroon);color:#fff}
+.contact .btn.solid:hover{background:var(--maroon-dk);border-color:var(--maroon-dk)}
+.note{font-size:13.5px;color:#3A2328;margin-top:10px}
+.links a{display:flex;justify-content:space-between;align-items:center;color:var(--ink);text-decoration:none;padding:16px 0;border-bottom:1px solid rgba(36,22,26,.22);font-weight:600}
+.links a:hover{color:var(--maroon)}
+.mail{font:600 15px 'JetBrains Mono',monospace;color:var(--maroon)}
 
 footer{padding:36px 0;font-size:14px;color:var(--muted)}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 
 @media (max-width:900px){
   .hero .wrap,.about,.partners,.contact .grid{grid-template-columns:1fr}
-  .eyes{max-width:280px;order:-1}
+  .eyes{max-width:200px;order:-1}
   .lib{grid-template-columns:1fr}
   .ep-list{flex-direction:row;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px}
   .ep-btn{min-width:200px;scroll-snap-align:start}
   .ep-panel{grid-template-columns:1fr}
   .player{max-width:280px}
-  nav ul{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:var(--cream);border-bottom:1px solid var(--line)}
+  nav ul{display:none;position:absolute;top:80px;left:0;right:0;flex-direction:column;gap:0;background:var(--cream);border-bottom:1px solid var(--line)}
   nav ul.open{display:flex}
   nav li a{display:block;padding:14px 24px}
   .menu-btn{display:block}
@@ -457,7 +457,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 
   <section id="contact" class="contact">
     <div class="wrap">
-      <div class="kicker" style="color:var(--gold)">Contact</div>
+      <div class="kicker" style="color:var(--maroon)">Contact</div>
       <h2>What have you always wondered about Qatar?</h2>
       <p class="lede">The best questions become episodes. Send yours, or tell us if you think we got something wrong.</p>
       <div class="grid">
