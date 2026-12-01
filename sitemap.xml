@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://qatarqurious.com/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <video:video>
       <video:thumbnail_loc>https://qatarqurious.com/thumbs/ep1.jpg</video:thumbnail_loc>
       <video:title>Where Does Qatar&#x27;s Tap Water Come From?</video:title>
@@ -16,6 +16,13 @@
       <video:description>Parts of Qatar are cooled by district cooling: chilled water from central plants piped through buildings in a closed loop. Official figures say it can use 30–40% less energy than conventional air conditioning; 71 plants were running in 2024.</video:description>
       <video:player_loc>https://www.youtube.com/embed/fDsyXvcX5ns</video:player_loc>
       <video:publication_date>2026-11-27T18:30:00+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/aRq8kb8Z4L4/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Can a Taxi in Doha Drive Itself?</video:title>
+      <video:description>Since 2025, robotaxis have been driving Doha&#x27;s streets on their own, using six cameras, four radars and four lidar scanners, and the Ministry of Transport says 94% of trial trips needed no human help. In phase two nobody sits in the driver&#x27;s seat, though a supervisor still rides up front and operators watch remotely.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/aRq8kb8Z4L4</video:player_loc>
+      <video:publication_date>2026-12-01T16:00:00+03:00</video:publication_date>
     </video:video>
   </url>
 </urlset>
