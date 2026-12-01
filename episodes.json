@@ -55,14 +55,41 @@
         "Qatari Diar, via QNA (2026)"
       ],
       "checked": "22 Nov 2026"
+    },
+    {
+      "n": "EP3",
+      "id": "ep3",
+      "title": "Can a taxi in Doha drive itself?",
+      "youtube_title": "Can a Taxi in Doha Drive Itself?",
+      "youtube_id": "aRq8kb8Z4L4",
+      "date": "Tue 1 Dec 2026",
+      "published": "2026-12-01T16:00:00+03:00",
+      "summary": "Since 2025, robotaxis have been driving Doha's streets on their own, using six cameras, four radars and four lidar scanners, and the Ministry of Transport says 94% of trial trips needed no human help. In phase two nobody sits in the driver's seat, though a supervisor still rides up front and operators watch remotely.",
+      "transcript": [
+        "Ten years ago, a car with no one at the wheel was the stuff of scary movies.",
+        "Today, it's a taxi in Doha.",
+        "Since 2025, robotaxis have driven Doha's streets on their own, using six cameras, four radars… and four lidar scanners.",
+        "The ministry says ninety-four percent of trial trips needed no human help.",
+        "Now phase two: nobody in the driver's seat. So if your taxi one day arrives without a driver… don't panic.",
+        "The ministry wants self-driving buses too, and expects fewer crashes and shorter journeys.",
+        "Fewer crashes? In the US, one robotaxi company's own study with an insurer found ninety-two percent fewer injury claims than human drivers.",
+        "The catch: a supervisor still rides up front, operators watch remotely, and the rules on traffic and insurance still need to change.",
+        "Next time on Qatar Qurious: what's changing on your number plate?"
+      ],
+      "tradeoff": "A supervisor still rides up front, operators watch remotely, and the rules on traffic and insurance still need to change before robotaxis can be fully deployed.",
+      "sources": [
+        "Ministry of Transport, robotaxi test run announced (27 Jun 2025)",
+        "Ministry of Transport, phase 1 results (7 Jul 2026)",
+        "Ministry of Transport, Autonomous Vehicle Strategy overview (2025)",
+        "The Peninsula, phase 2 begins (22 Nov 2026)",
+        "The Peninsula, sensors (1 Oct 2025)",
+        "Gulf Times, the ministry's 2050 transport plans (2026)",
+        "Waymo with Swiss Re, US insurance-claims study (Dec 2024; the company's own research)"
+      ],
+      "checked": "23 Nov 2026"
     }
   ],
   "coming": [
-    {
-      "n": "EP3",
-      "title": "Can a taxi in Doha drive itself?",
-      "date": "Tue 1 Dec"
-    },
     {
       "n": "EP4",
       "title": "What's changing on your number plate?",
@@ -72,6 +99,11 @@
       "n": "EP5",
       "title": "How does the desert grow a rose?",
       "date": "Tue 8 Dec"
+    },
+    {
+      "n": "EP6",
+      "title": "What changes on Qatar's roads on 19 December?",
+      "date": "Fri 11 Dec"
     }
   ]
 }
