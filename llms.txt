@@ -8,11 +8,12 @@ Every episode is built from a claim sheet: each sentence is tied to an official 
 - [Where Does Qatar's Tap Water Come From?](https://www.youtube.com/shorts/men6WHLrRyc): Almost all of Qatar's tap water starts in the sea. It is desalinated, stored in giant reservoirs holding about five days of supply, and carried through more than 11,000 km of pipes. Sources: KAHRAMAA; Qatar University review, Frontiers in Marine Science (2022); Al Jazeera (2026); The Peninsula (2025, 2026). Checked 22 Nov 2026.
 - [How Does Qatar Keep Cool?](https://www.youtube.com/shorts/fDsyXvcX5ns): Parts of Qatar are cooled by district cooling: chilled water from central plants piped through buildings in a closed loop. Official figures say it can use 30–40% less energy than conventional air conditioning; 71 plants were running in 2024. Sources: National Planning Council, District Cooling Statistics 2024; KAHRAMAA (2023); Guinness World Records (2025); Qatari Diar, via QNA (2026). Checked 22 Nov 2026.
 - [Can a Taxi in Doha Drive Itself?](https://www.youtube.com/shorts/aRq8kb8Z4L4): Since 2025, robotaxis have been driving Doha's streets on their own, using six cameras, four radars and four lidar scanners, and the Ministry of Transport says 94% of trial trips needed no human help. In phase two nobody sits in the driver's seat, though a supervisor still rides up front and operators watch remotely. Sources: Ministry of Transport, robotaxi test run announced (27 Jun 2025); Ministry of Transport, phase 1 results (7 Jul 2026); Ministry of Transport, Autonomous Vehicle Strategy overview (2025); The Peninsula, phase 2 begins (22 Nov 2026); The Peninsula, sensors (1 Oct 2025); Gulf Times, the ministry's 2050 transport plans (2026); Waymo with Swiss Re, US insurance-claims study (Dec 2024; the company's own research). Checked 23 Nov 2026.
+- [What Do Q, T and R Mean on Qatar's New Number Plates?](https://www.youtube.com/shorts/GvQ5noPSW1U): Qatar is switching to a new number plate design, one phase at a time, and the Interior Ministry says the new plates are easier for people and smart cameras to read. Q, T and R are series letters, each opening up a whole new set of numbers: private cars start with Q, then T, then R, and other vehicles will get two letters. Sources: Ministry of Interior via QNA, Vehicle Number Plate Replacement Project (12 Dec 2025); Gulf Times, MoI launches project for vehicle number plate replacement (12 Dec 2025); The Peninsula, Phase 2 of the replacement project (25 Mar 2026). Checked 23 Nov 2026.
 
 ## Coming next
-- What's changing on your number plate? (Fri 4 Dec)
-- How does the desert grow a rose? (Tue 8 Dec)
+- How does the desert grow roses? (Tue 8 Dec)
 - What changes on Qatar's roads on 19 December? (Fri 11 Dec)
+- Why one phone call could cost you your car (Sat 12 Dec)
 
 ## Links
 - [Website](https://qatarqurious.com/)

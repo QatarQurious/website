@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://qatarqurious.com/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <video:video>
       <video:thumbnail_loc>https://qatarqurious.com/thumbs/ep1.jpg</video:thumbnail_loc>
       <video:title>Where Does Qatar&#x27;s Tap Water Come From?</video:title>
@@ -23,6 +23,13 @@
       <video:description>Since 2025, robotaxis have been driving Doha&#x27;s streets on their own, using six cameras, four radars and four lidar scanners, and the Ministry of Transport says 94% of trial trips needed no human help. In phase two nobody sits in the driver&#x27;s seat, though a supervisor still rides up front and operators watch remotely.</video:description>
       <video:player_loc>https://www.youtube.com/embed/aRq8kb8Z4L4</video:player_loc>
       <video:publication_date>2026-12-01T16:00:00+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/GvQ5noPSW1U/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>What Do Q, T and R Mean on Qatar&#x27;s New Number Plates?</video:title>
+      <video:description>Qatar is switching to a new number plate design, one phase at a time, and the Interior Ministry says the new plates are easier for people and smart cameras to read. Q, T and R are series letters, each opening up a whole new set of numbers: private cars start with Q, then T, then R, and other vehicles will get two letters.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/GvQ5noPSW1U</video:player_loc>
+      <video:publication_date>2026-12-04T10:00:08+03:00</video:publication_date>
     </video:video>
   </url>
 </urlset>
