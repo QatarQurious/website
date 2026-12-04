@@ -129,7 +129,7 @@ open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write(f"""<?xml v
 # ---------- llms.txt
 llms = f"""# Qatar Qurious
 
-> Qatar Qurious is an educational brand of short, animated, source-backed explainers on how everyday Qatar works. Faceless animation, in English, new episodes every Tuesday and Friday. Flagship series: How Everyday Qatar Works. Sign-off: "See everyday Qatar differently."
+> Qatar Qurious is an educational brand of short, animated, source-backed explainers on how everyday Qatar works. Faceless animation, in English. Flagship series: How Everyday Qatar Works. Sign-off: "See everyday Qatar differently."
 
 Every episode is built from a claim sheet: each sentence is tied to an official or credible source, the date it was checked, and a confidence level. Each episode also states the cost or limit of the system it explains. Illustrations are schematic, not plans or maps.
 
