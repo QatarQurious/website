@@ -115,14 +115,43 @@
         "The Peninsula, Phase 2 of the replacement project (25 Mar 2026)"
       ],
       "checked": "23 Nov 2026"
+    },
+    {
+      "n": "EP5",
+      "id": "ep5",
+      "title": "How does the desert grow a rose?",
+      "youtube_title": "How Does the Desert Grow a Rose?",
+      "youtube_id": "QQS350zzxTk",
+      "date": "Tue 8 Dec 2026",
+      "published": "2026-12-08T16:00:36+03:00",
+      "summary": "A desert rose starts in a sabkha, a salt flat where salty water sits just under the sand: as the water evaporates, gypsum grows in thin, flat blades that fan out like petals and trap grains of sand, so each rose is the colour of its desert. Qatar has the right conditions, with gypsum-rich salt flats near Dukhan and Mesaieed, and the National Museum of Qatar is based on the desert rose, with more than five hundred interlocking discs.",
+      "transcript": [
+        "How does the desert grow a rose… out of crystal and sand?",
+        "It starts in a sabkha: a salt flat, where salty water sits just under the sand.",
+        "As the water evaporates in the heat, the minerals dissolved in it are left behind… and crystallise.",
+        "Gypsum grows in thin, flat blades that fan out like petals, trapping grains of sand as they grow. That's why each rose is the colour of its desert.",
+        "And no, lightning doesn't make them. That's a different desert treasure.",
+        "Qatar has the right conditions: salt flats near Dukhan and Mesaieed are rich in gypsum.",
+        "And you've probably seen a giant one. The National Museum of Qatar is based on the desert rose: more than five hundred interlocking discs, like petals.",
+        "The catch: gypsum is soft enough to scratch with a fingernail, and water slowly dissolves it. So a desert rose lasts best where it was born… in the dry desert.",
+        "Next time on Qatar Qurious: what changes on Qatar's roads on December 19th?"
+      ],
+      "tradeoff": "Gypsum is soft enough to scratch with a fingernail, and water slowly dissolves it, so a desert rose lasts best where it was born, in the dry desert.",
+      "sources": [
+        "Emirates Soil Museum (ICBA), Gypsum Formed in Many Shapes",
+        "Geological Quarterly (2014), sand roses in Gulf-coast sabkhas",
+        "Qatar University Science Journal, Geologic evolution of the Dukhan salt flats",
+        "Springer, gypsum in the Umm Said (Mesaieed) sabkha",
+        "Qatar Museums, National Museum of Qatar press kit",
+        "Architectural Record, National Museum of Qatar (disc count)",
+        "Encyclopaedia Britannica, mineral hardness",
+        "Manitoba Geological Survey, gypsum",
+        "Utah Geological Survey, fulgurites"
+      ],
+      "checked": "24 Nov 2026"
     }
   ],
   "coming": [
-    {
-      "n": "EP5",
-      "title": "How does the desert grow roses?",
-      "date": "Tue 8 Dec"
-    },
     {
       "n": "EP6",
       "title": "What changes on Qatar's roads on 19 December?",
@@ -132,6 +161,11 @@
       "n": "EP7",
       "title": "Why one phone call could cost you your car",
       "date": "Sat 12 Dec"
+    },
+    {
+      "n": "EP8",
+      "title": "The new rules for children in cars",
+      "date": "Sun 13 Dec"
     }
   ]
 }
