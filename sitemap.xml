@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://qatarqurious.com/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <video:video>
       <video:thumbnail_loc>https://qatarqurious.com/thumbs/ep1.jpg</video:thumbnail_loc>
       <video:title>Where Does Qatar&#x27;s Tap Water Come From?</video:title>
@@ -30,6 +30,13 @@
       <video:description>Qatar is switching to a new number plate design, one phase at a time, and the Interior Ministry says the new plates are easier for people and smart cameras to read. Q, T and R are series letters, each opening up a whole new set of numbers: private cars start with Q, then T, then R, and other vehicles will get two letters.</video:description>
       <video:player_loc>https://www.youtube.com/embed/GvQ5noPSW1U</video:player_loc>
       <video:publication_date>2026-12-04T10:00:08+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/QQS350zzxTk/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>How Does the Desert Grow a Rose?</video:title>
+      <video:description>A desert rose starts in a sabkha, a salt flat where salty water sits just under the sand: as the water evaporates, gypsum grows in thin, flat blades that fan out like petals and trap grains of sand, so each rose is the colour of its desert. Qatar has the right conditions, with gypsum-rich salt flats near Dukhan and Mesaieed, and the National Museum of Qatar is based on the desert rose, with more than five hundred interlocking discs.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/QQS350zzxTk</video:player_loc>
+      <video:publication_date>2026-12-08T16:00:36+03:00</video:publication_date>
     </video:video>
   </url>
 </urlset>
