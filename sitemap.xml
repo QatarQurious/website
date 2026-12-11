@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://qatarqurious.com/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <video:video>
       <video:thumbnail_loc>https://qatarqurious.com/thumbs/ep1.jpg</video:thumbnail_loc>
       <video:title>Where Does Qatar&#x27;s Tap Water Come From?</video:title>
@@ -37,6 +37,13 @@
       <video:description>A desert rose starts in a sabkha, a salt flat where salty water sits just under the sand: as the water evaporates, gypsum grows in thin, flat blades that fan out like petals and trap grains of sand, so each rose is the colour of its desert. Qatar has the right conditions, with gypsum-rich salt flats near Dukhan and Mesaieed, and the National Museum of Qatar is based on the desert rose, with more than five hundred interlocking discs.</video:description>
       <video:player_loc>https://www.youtube.com/embed/QQS350zzxTk</video:player_loc>
       <video:publication_date>2026-12-08T16:00:36+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/ru7YJSbQHfc/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Qatar&#x27;s 15-Year Car Rule: What the New Law Says</video:title>
+      <video:description>Under Qatar&#x27;s new Traffic Law, a car more than 15 years past its year of manufacture can be refused a licence or a renewal, though age is one reason among several, along with poor condition, safety, and Qatari standards. There are two exceptions, antique cars and cars that meet conditions set by the Ministry of Interior, and the law takes effect on 19 December.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/ru7YJSbQHfc</video:player_loc>
+      <video:publication_date>2026-12-11T10:00:32+03:00</video:publication_date>
     </video:video>
   </url>
 </urlset>
