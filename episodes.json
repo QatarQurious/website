@@ -149,14 +149,35 @@
         "Utah Geological Survey, fulgurites"
       ],
       "checked": "24 Nov 2026"
+    },
+    {
+      "n": "EP6",
+      "id": "ep6",
+      "title": "Qatar's 15-year car rule: what the new law says",
+      "youtube_title": "Qatar's 15-Year Car Rule: What the New Law Says",
+      "youtube_id": "ru7YJSbQHfc",
+      "date": "Fri 11 Dec 2026",
+      "published": "2026-12-11T10:00:32+03:00",
+      "summary": "Under Qatar's new Traffic Law, a car more than 15 years past its year of manufacture can be refused a licence or a renewal, though age is one reason among several, along with poor condition, safety, and Qatari standards. There are two exceptions, antique cars and cars that meet conditions set by the Ministry of Interior, and the law takes effect on 19 December.",
+      "transcript": [
+        "Is your car more than fifteen years old? Qatar's new Traffic Law has a rule about that.",
+        "Under the new law, a car more than fifteen years past its year of manufacture… can be refused a licence, or a renewal.",
+        "Can… not will. Age is one reason among several, along with poor condition, safety, and Qatari standards.",
+        "There are two exceptions: antique cars… and cars that meet conditions set by the Ministry of Interior.",
+        "The catch: those conditions haven't been published yet. So for now, no one can say which older cars will qualify.",
+        "The law takes effect on the nineteenth of December. Existing licences stay valid until they expire… and registered vehicles get up to six months to comply.",
+        "If your car is older, check your own case with the Ministry of Interior.",
+        "Next on Qatar Qurious: why one phone call could cost you your car."
+      ],
+      "tradeoff": "The conditions set by the Ministry of Interior haven't been published yet, so for now no one can say which older cars will qualify.",
+      "sources": [
+        "Law No. 19 of 2026 promulgating the Traffic Law, Official Gazette Issue 22, 18 Nov 2026 (Traffic Law Arts. 10 and 24; promulgating law Arts. 2 and 3)",
+        "Ministry of Interior via QNA, 18 Nov 2026 (effective date)"
+      ],
+      "checked": "2 Dec 2026"
     }
   ],
   "coming": [
-    {
-      "n": "EP6",
-      "title": "What changes on Qatar's roads on 19 December?",
-      "date": "Fri 11 Dec"
-    },
     {
       "n": "EP7",
       "title": "Why one phone call could cost you your car",
@@ -166,6 +187,11 @@
       "n": "EP8",
       "title": "The new rules for children in cars",
       "date": "Sun 13 Dec"
+    },
+    {
+      "n": "EP9",
+      "title": "Why driving too slowly is now an offence",
+      "date": "Mon 14 Dec"
     }
   ]
 }
