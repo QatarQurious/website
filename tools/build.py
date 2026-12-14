@@ -2,13 +2,14 @@
 """Qatar Qurious site generator.
 
 Reads episodes.json and regenerates, in place:
-  - index.html: the episode list + panels (between QQ:EPISODES markers)
+  - index.html: the road data + library cards (between QQ:EPISODES markers)
                 and the JSON-LD block (between QQ:LD markers)
   - sitemap.xml (lastmod = today, Qatar time; one video entry per episode)
   - llms.txt
 
 Run from the repo root:  python3 tools/build.py
 Only episodes.json (and thumbs/epN.jpg, if available) should be edited by hand.
+Optional per-episode field "road_rank" (integer) puts an episode earlier on the homepage road.
 """
 import json, re, html, os, datetime
 
@@ -42,39 +43,34 @@ def replace_between(s, name, new):
     return s[:i] + "\n" + new + "\n" + s[j:]
 
 
-# ---------- episode list + panels
-lst, panels = [], []
-for i, e in enumerate(EPS):
-    yt, sel = e["youtube_id"], "true" if i == 0 else "false"
-    lst.append(f'<button class="ep-btn" role="tab" id="tab-{e["id"]}" aria-controls="{e["id"]}" aria-selected="{sel}">'
-               f'<span class="n">{e["n"]} · {e["date"]}</span><span class="t">{E(e["title"])}</span></button>')
+# ---------- road data (the drive) + library cards
+# Road: up to 8 screens. If any episode has an integer "road_rank" in episodes.json, those lead (lowest first)
+# and the rest are filled with the newest episodes; with no ranks, it is simply the newest 8 in release order.
+ROAD_MAX = 8
+ranked = sorted([e for e in EPS if isinstance(e.get("road_rank"), int)], key=lambda e: e["road_rank"])
+rest = [e for e in EPS if e not in ranked]
+road = (ranked + rest[::-1])[:ROAD_MAX] if ranked else EPS[-ROAD_MAX:]
+road_json = json.dumps([{"n": e["n"], "title": e["title"], "yid": e["youtube_id"], "date": e["date"], "thumb": thumb(e)}
+                        for e in road], ensure_ascii=False).replace("</", "<\\/")
+cards = []
+for e in reversed(EPS):
+    yt = e["youtube_id"]
     tr = "".join(f"<p>{E(l)}</p>" for l in e["transcript"])
     src = "".join(f"<li>{E(x)}</li>" for x in e["sources"])
-    t = thumb(e)
-    img = (f'<img src="{t}" width="540" height="960"' if t.startswith("/") else
-           f'<img src="{t}"') + f' alt="{E(e["title"])}, Qatar Qurious episode thumbnail" loading="lazy">'
-    panels.append(f'''<article class="ep-panel" id="{e["id"]}" role="tabpanel" aria-labelledby="tab-{e["id"]}"{'' if i == 0 else ' hidden'}>
-  <div class="media"><div class="player"><a class="poster" href="https://www.youtube.com/shorts/{yt}" rel="noopener" data-yt="{yt}" aria-label="Play {E(e["title"])}">{img}<span class="play">▶ Play</span></a></div>
-    <a class="sub" href="https://www.youtube.com/@QatarQurious?sub_confirmation=1" rel="noopener" target="_blank">Subscribe on YouTube</a></div>
-  <div class="ep-meta">
-    <h3>{E(e["title"])}</h3>
-    <div class="date">{e["n"]} · Released {e["date"]}</div>
-    <p class="sum">{E(e["summary"])}</p>
-    <div class="tabs" role="tablist"><button class="tab" data-t="transcript" aria-selected="true">Transcript</button><button class="tab" data-t="sources" aria-selected="false">Sources</button><button class="tab" data-t="catch" aria-selected="false">The catch</button></div>
-    <div class="pane transcript on" data-p="transcript">{tr}</div>
-    <div class="pane" data-p="sources"><div class="receipt"><div class="hd"><span>QATAR QURIOUS</span><span>{e["n"]}</span></div><ul>{src}</ul><div class="ft"><span>Illustrations schematic</span><span class="stamp">CHECKED {e["checked"].upper()}</span></div></div>
-      <p class="srcnote">Full source links are in the <a href="https://www.youtube.com/shorts/{yt}" rel="noopener">YouTube description</a>. Spot an error? <a href="#" data-mail="correction">Tell us</a>.</p></div>
-    <div class="pane" data-p="catch"><div class="tradeoff"><b>The trade-off.</b> {E(e["tradeoff"])}</div></div>
-  </div>
+    cards.append(f'''<article class="ep" id="{e["id"]}">
+  <button class="tb" type="button" data-yt="{yt}" data-t="{E(e["title"], quote=True)}" aria-label="Play: {E(e["title"], quote=True)}"><span class="fb"><b>{e["n"]}</b><i>{E(e["title"])}</i></span><img alt="{E(e["title"], quote=True)}, Qatar Qurious episode thumbnail" loading="lazy" src="{thumb(e)}"><span class="pl"></span></button>
+  <p class="m">{e["n"]} · {E(e["date"].upper())}</p>
+  <h3>{E(e["title"])}</h3>
+  <p class="sum">{E(e["summary"])}</p>
+  <details><summary>The catch, the sources and the transcript</summary>
+    <p class="ct"><b>The catch.</b> {E(e["tradeoff"])}</p>
+    <h4>Sources</h4><ul>{src}</ul>
+    <p class="ck">Checked on {E(e["checked"])}</p>
+    <h4>Transcript</h4><div class="tr">{tr}</div>
+    <p class="wy"><a href="https://www.youtube.com/shorts/{yt}" rel="noopener">Watch on YouTube</a></p>
+  </details>
 </article>''')
-for c in COMING:
-    lst.append(f'<div class="ep-btn soon" aria-disabled="true"><span class="n">{c["n"]} · {c["date"]}</span><span class="t">Coming: {E(c["title"])}</span></div>')
-episodes_html = f'''<div class="ep-list" role="tablist" aria-label="Episodes" id="epList">
-          {"".join(lst)}
-        </div>
-        <div class="ep-panels">
-{"".join(panels)}
-        </div>'''
+episodes_html = '<script type="application/json" id="qq-eps">' + road_json + "</script>\n" + "\n".join(cards)
 
 # ---------- JSON-LD: keep Organization/WebSite/Series, rebuild FAQ + videos
 path = os.path.join(ROOT, "index.html")
@@ -83,10 +79,6 @@ s = open(path, encoding="utf-8").read()
 if "<!--QQ:LD:START-->" not in s:
     a = s.index('<script type="application/ld+json">'); b = s.index("</script>", a) + len("</script>")
     s = s[:a] + "<!--QQ:LD:START-->\n" + s[a:b] + "\n<!--QQ:LD:END-->" + s[b:]
-if "<!--QQ:EPISODES:START-->" not in s:
-    a = s.index('<div class="ep-list" role="tablist"')
-    b = s.index("</article>\n        </div>", a) + len("</article>\n        </div>")
-    s = s[:a] + "<!--QQ:EPISODES:START-->\n" + s[a:b] + "\n<!--QQ:EPISODES:END-->" + s[b:]
 old = re.search(r'<script type="application/ld\+json">\s*(.*?)\s*</script>', s, re.S).group(1)
 keep = [n for n in json.loads(old)["@graph"] if n.get("@type") not in ("FAQPage", "VideoObject")]
 faq = {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": e["youtube_title"], "acceptedAnswer": {
