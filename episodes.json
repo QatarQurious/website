@@ -175,23 +175,77 @@
         "Ministry of Interior via QNA, 18 Nov 2026 (effective date)"
       ],
       "checked": "2 Dec 2026"
+    },
+    {
+      "n": "EP7",
+      "id": "ep7",
+      "title": "Phone at the wheel? Qatar's new 90-day rule",
+      "youtube_title": "Phone at the Wheel? Qatar's New 90-Day Rule",
+      "youtube_id": "VqX-1TqyBTs",
+      "date": "Sat 12 Dec 2026",
+      "published": "2026-12-12T10:00:10+03:00",
+      "summary": "Under Qatar's new Traffic Law, drivers must not hold or use a phone or any other device by hand while driving, or watch video on the car's screen. Hand-held phone use is one of 34 grounds on which the Director General of Traffic can order a car impounded for up to 90 days, and the settlement for the offence itself is QAR 500.",
+      "transcript": [
+        "Could one phone call cost you your car for three months? Under Qatar's new Traffic Law, it can.",
+        "From the nineteenth of December, drivers must not hold or use a phone, or any other device, by hand while driving… or watch video on the car's screen.",
+        "Break that rule, and the Director General of Traffic can order your car impounded… for up to ninety days.",
+        "Hand-held phone use is one of thirty-four grounds for that impound, alongside things like reckless and wrong-way driving.",
+        "The settlement for the offence itself is five hundred riyals. In court, the maximum is a year in prison, a ten-thousand-riyal fine, or both.",
+        "The catch: the settlement is small, but ninety days without a car costs far more… and the impound is the Director General's call.",
+        "Do it again, and a court may confiscate the car outright. Penalties for repeat offenders double.",
+        "Keep the phone down from the nineteenth of December… or better still, start today.",
+        "Next on Qatar Qurious: the new rules for children in cars."
+      ],
+      "tradeoff": "The settlement is small, but ninety days without a car costs far more, and the impound is the Director General's call.",
+      "sources": [
+        "Law No. 19 of 2026 promulgating the Traffic Law, Official Gazette Issue 22, 18 Nov 2026 (Traffic Law Arts. 62, 99, 111, 117, 119 and the settlement schedule)",
+        "Ministry of Interior via QNA, 18 Nov 2026 (effective date)"
+      ],
+      "checked": "30 Nov 2026"
+    },
+    {
+      "n": "EP8",
+      "id": "ep8",
+      "title": "Children in cars: Qatar's new rules",
+      "youtube_title": "Children in Cars: Qatar's New Rules",
+      "youtube_id": "RgxOieLcs1s",
+      "date": "Sun 13 Dec 2026",
+      "published": "2026-12-13T16:00:11+03:00",
+      "summary": "Under Qatar's new Traffic Law, children under ten may not sit in the front seats, and the driver and front passenger must wear seat belts. It is also forbidden to leave a child under thirteen in a car without an adult, one of the law's heaviest penalties, and the law sets no minimum time.",
+      "transcript": [
+        "Your child in the front seat? Under Qatar's new Traffic Law… check their age first.",
+        "Children under ten may not sit in the front seats.",
+        "And the driver and the front passenger must wear seat belts.",
+        "It's also forbidden to leave a child under thirteen in a car without an adult. The same goes for anyone who needs an adult with them because of disability, illness or age.",
+        "It's one of the law's heaviest penalties: up to three years in prison, a fine of up to twenty thousand riyals, or both. The settlement is ten thousand.",
+        "The catch: the law sets no minimum time. A quick dash into a shop counts the same.",
+        "One more: throwing rubbish or spitting from a car, moving or parked, can mean a ten-thousand-riyal fine. The settlement is two thousand.",
+        "These rules apply from the nineteenth of December.",
+        "Next on Qatar Qurious: why driving too slowly is now an offence."
+      ],
+      "tradeoff": "The law sets no minimum time, so a quick dash into a shop counts the same.",
+      "sources": [
+        "Law No. 19 of 2026 promulgating the Traffic Law, Official Gazette Issue 22, 18 Nov 2026 (Traffic Law Arts. 61, 62, 64, 71, 110, 116 and the settlement schedule)",
+        "Ministry of Interior via QNA, 18 Nov 2026 (effective date)"
+      ],
+      "checked": "30 Nov 2026"
     }
   ],
   "coming": [
     {
-      "n": "EP7",
-      "title": "Why one phone call could cost you your car",
-      "date": "Sat 12 Dec"
-    },
-    {
-      "n": "EP8",
-      "title": "The new rules for children in cars",
-      "date": "Sun 13 Dec"
-    },
-    {
       "n": "EP9",
       "title": "Why driving too slowly is now an offence",
       "date": "Mon 14 Dec"
+    },
+    {
+      "n": "EP10",
+      "title": "How fines, settlements and points really work",
+      "date": "Tue 15 Dec"
+    },
+    {
+      "n": "EP11",
+      "title": "E-scooters, licences and pedestrians",
+      "date": "Wed 16 Dec"
     }
   ]
 }
