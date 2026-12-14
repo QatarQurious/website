@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://qatarqurious.com/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <video:video>
       <video:thumbnail_loc>https://qatarqurious.com/thumbs/ep1.jpg</video:thumbnail_loc>
       <video:title>Where Does Qatar&#x27;s Tap Water Come From?</video:title>
@@ -44,6 +44,20 @@
       <video:description>Under Qatar&#x27;s new Traffic Law, a car more than 15 years past its year of manufacture can be refused a licence or a renewal, though age is one reason among several, along with poor condition, safety, and Qatari standards. There are two exceptions, antique cars and cars that meet conditions set by the Ministry of Interior, and the law takes effect on 19 December.</video:description>
       <video:player_loc>https://www.youtube.com/embed/ru7YJSbQHfc</video:player_loc>
       <video:publication_date>2026-12-11T10:00:32+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/VqX-1TqyBTs/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Phone at the Wheel? Qatar&#x27;s New 90-Day Rule</video:title>
+      <video:description>Under Qatar&#x27;s new Traffic Law, drivers must not hold or use a phone or any other device by hand while driving, or watch video on the car&#x27;s screen. Hand-held phone use is one of 34 grounds on which the Director General of Traffic can order a car impounded for up to 90 days, and the settlement for the offence itself is QAR 500.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/VqX-1TqyBTs</video:player_loc>
+      <video:publication_date>2026-12-12T10:00:10+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/RgxOieLcs1s/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Children in Cars: Qatar&#x27;s New Rules</video:title>
+      <video:description>Under Qatar&#x27;s new Traffic Law, children under ten may not sit in the front seats, and the driver and front passenger must wear seat belts. It is also forbidden to leave a child under thirteen in a car without an adult, one of the law&#x27;s heaviest penalties, and the law sets no minimum time.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/RgxOieLcs1s</video:player_loc>
+      <video:publication_date>2026-12-13T16:00:11+03:00</video:publication_date>
     </video:video>
   </url>
 </urlset>
