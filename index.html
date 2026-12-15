@@ -407,20 +407,18 @@ function buildBg(){
 /* ---------- the road ---------- */
 function quad(x0,x1,z0,z1,fill){var a=P(x0,z0),b=P(x1,z0),c2=P(x1,z1),d=P(x0,z1);ctx.fillStyle=fill;ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1]);ctx.lineTo(c2[0],c2[1]);ctx.lineTo(d[0],d[1]);ctx.closePath();ctx.fill()}
 function palm(x,z,hgt){
-  var p=P(x,z),s=f/z,hh=hgt*s,trunk=fog([96,82,66],z,170),leaf=fog([44,92,54],z,170),leaf2=fog([64,116,70],z,170);
-  var tx=p[0],ty=p[1]-hh;
-  ctx.strokeStyle=trunk;ctx.lineCap='round';ctx.lineWidth=Math.max(1.4,.34*s);
-  ctx.beginPath();ctx.moveTo(p[0],p[1]);ctx.lineTo(tx,ty);ctx.stroke();
-  for(var k=0;k<2;k++){
-    ctx.strokeStyle=k?leaf2:leaf;ctx.lineWidth=Math.max(1.2,(k?.2:.3)*s);
-    for(var i=0;i<9;i++){var a=-Math.PI*(.04+i/8*.92),L=(k?2.2:2.8)*s;
-      var ex=tx+Math.cos(a)*L,ey=ty+Math.sin(a)*L*.5+L*.42;
-      ctx.beginPath();ctx.moveTo(tx,ty);ctx.quadraticCurveTo(tx+Math.cos(a)*L*.55,ty+Math.sin(a)*L*.8-L*.12,ex,ey);ctx.stroke()}
-  }
+  var p=P(x,z),s=f/z,hh=hgt*s,col=fog([34,42,46],z,170),lean=(x>0?1:-1)*.5*s;
+  var tx=p[0]+lean,ty=p[1]-hh;
+  ctx.strokeStyle=col;ctx.lineCap='round';ctx.lineWidth=Math.max(1.2,.36*s);
+  ctx.beginPath();ctx.moveTo(p[0],p[1]);ctx.quadraticCurveTo(p[0]+lean*.1,p[1]-hh*.55,tx,ty);ctx.stroke();
+  ctx.lineWidth=Math.max(1,.2*s);
+  for(var i=0;i<8;i++){var a=-Math.PI*(.05+i/7*.9),L=(2.6+(i%3)*.35)*s;
+    var ex=tx+Math.cos(a)*L,ey=ty+Math.sin(a)*L*.55+L*.32;
+    ctx.beginPath();ctx.moveTo(tx,ty);ctx.quadraticCurveTo(tx+Math.cos(a)*L*.55,ty+Math.sin(a)*L*.75-L*.1,ex,ey);ctx.stroke()}
 }
 function shrub(x,z){
-  var p=P(x,z),s=f/z,c1=fog([48,98,56],z,150),c2=fog([70,126,76],z,150);
-  [[-.45,.0,.55,c1],[.45,.0,.5,c1],[0,-.12,.62,c2]].forEach(function(b){ctx.fillStyle=b[3];ctx.beginPath();ctx.ellipse(p[0]+b[0]*s,p[1]-(.42+b[1])*s,b[2]*s,(b[2]*.85)*s,0,0,6.2832);ctx.fill()});
+  var p=P(x,z),s=f/z,c1=fog([62,104,66],z,150),c2=fog([84,128,86],z,150);
+  [[-.28,.34,c1],[.28,.34,c1],[0,.42,c2]].forEach(function(b){ctx.fillStyle=b[2];ctx.beginPath();ctx.ellipse(p[0]+b[0]*s,p[1]-b[1]*s,.32*s,.26*s,0,0,6.2832);ctx.fill()});
 }
 function lamp(x,z){
   var p=P(x,z),s=f/z,hh=8.6*s,dir=x>0?-1:1,col=fog([40,46,52],z,170);
@@ -471,14 +469,14 @@ function draw(zc){
       ctx.save();ctx.translate(pr[0],pr[1]);ctx.scale(1,len/wid);
       var rgr=ctx.createRadialGradient(0,0,0,0,0,wid);rgr.addColorStop(0,'rgba(255,236,200,.26)');rgr.addColorStop(1,'rgba(255,236,200,0)');
       ctx.fillStyle=rgr;ctx.fillRect(-wid,0,wid*2,wid);ctx.restore()})}
-  /* roadside: identical on both sides, evenly spaced. Lamps every 29 m, a palm midway between lamps, a shrub every 7.25 m between them. */
+  /* roadside: identical on both sides, evenly spaced. Lamps every 29 m, a palm midway between lamps, a small shrub every 7.25 m between them. */
   var objs=[];
   function series(per,ph,fn){for(var k=Math.floor((zc+zn-ph)/per);;k++){var zw=k*per+ph,zz=zw-zc;if(zz>230)break;if(zz<8)continue;fn(zz)}}
   series(29,5.25,function(zz){objs.push({z:zz,t:0,x:rh+1.1},{z:zz,t:0,x:-(rh+1.1)})});
   series(29,19.75,function(zz){objs.push({z:zz,t:1,x:rh+2.5},{z:zz,t:1,x:-(rh+2.5)})});
   series(7.25,1.625,function(zz){objs.push({z:zz,t:2,x:rh+1.7},{z:zz,t:2,x:-(rh+1.7)})});
   objs.sort(function(a,b){return b.z-a.z});
-  objs.forEach(function(o){if(o.t===1)palm(o.x,o.z,6);else if(o.t===2)shrub(o.x,o.z);else lamp(o.x,o.z)});
+  objs.forEach(function(o){if(o.t===1)palm(o.x,o.z,6.6);else if(o.t===2)shrub(o.x,o.z);else lamp(o.x,o.z)});
   /* the car: dashboard edge and a soft vignette */
   var dg=ctx.createLinearGradient(0,H*.9,0,H);dg.addColorStop(0,'#171B1F');dg.addColorStop(1,'#050607');
   ctx.fillStyle=dg;ctx.beginPath();ctx.moveTo(0,H);ctx.lineTo(0,H*.945);ctx.quadraticCurveTo(W/2,H*.9,W,H*.945);ctx.lineTo(W,H);ctx.closePath();ctx.fill();
