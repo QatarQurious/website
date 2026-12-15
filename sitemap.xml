@@ -59,5 +59,19 @@
       <video:player_loc>https://www.youtube.com/embed/RgxOieLcs1s</video:player_loc>
       <video:publication_date>2026-12-13T16:00:11+03:00</video:publication_date>
     </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/s6xUDWbhc3I/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Too Slow Is Now an Offence: Qatar&#x27;s New Speed Rules</video:title>
+      <video:description>Under Qatar&#x27;s new Traffic Law, drivers must stay below the maximum speed and above the minimum, and driving abnormally slowly in a way that blocks traffic without a good reason is a separate offence, with a settlement of one thousand riyals. The Ministry of Interior says the first phase of a project will bring minimum and maximum limits to highways, but the actual numbers haven&#x27;t been published yet.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/s6xUDWbhc3I</video:player_loc>
+      <video:publication_date>2026-12-14T16:00:06+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/XlIz-WgV36A/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Settle, Pay, Lose Points: How Qatar&#x27;s New Traffic Fines Work</video:title>
+      <video:description>Under Qatar&#x27;s new Traffic Law, many offences can be settled instead of going to court: you pay the amount in the settlement schedule, the case is closed, and the authority may take off up to half if you pay within thirty days. Settling doesn&#x27;t remove the points, though: reach fourteen points and your licence is withdrawn for three months, and it all starts on the nineteenth of December.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/XlIz-WgV36A</video:player_loc>
+      <video:publication_date>2026-12-15T16:00:00+03:00</video:publication_date>
+    </video:video>
   </url>
 </urlset>
