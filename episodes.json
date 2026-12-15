@@ -229,23 +229,77 @@
         "Ministry of Interior via QNA, 18 Nov 2026 (effective date)"
       ],
       "checked": "30 Nov 2026"
+    },
+    {
+      "n": "EP9",
+      "id": "ep9",
+      "title": "Too slow is now an offence: Qatar's new speed rules",
+      "youtube_title": "Too Slow Is Now an Offence: Qatar's New Speed Rules",
+      "youtube_id": "s6xUDWbhc3I",
+      "date": "Mon 14 Dec 2026",
+      "published": "2026-12-14T16:00:06+03:00",
+      "summary": "Under Qatar's new Traffic Law, drivers must stay below the maximum speed and above the minimum, and driving abnormally slowly in a way that blocks traffic without a good reason is a separate offence, with a settlement of one thousand riyals. The Ministry of Interior says the first phase of a project will bring minimum and maximum limits to highways, but the actual numbers haven't been published yet.",
+      "transcript": [
+        "Driving slowly to stay safe? Under Qatar's new Traffic Law, too slow can be an offence.",
+        "From the nineteenth of December, drivers must stay below the maximum speed… and above the minimum.",
+        "Driving abnormally slowly, in a way that blocks traffic without a good reason, is a separate offence.",
+        "The settlement for that is one thousand riyals.",
+        "The Ministry of Interior says the first phase of a project will bring minimum and maximum limits to highways.",
+        "The catch: the actual numbers haven't been published yet. The executive regulation will set them, and they can differ between types of vehicle.",
+        "One more for the city: stay at least five metres behind a tram, don't slow down or stop in front of one without a reason, and never overtake it, on either side.",
+        "The settlement is one thousand riyals. Keep to both limits from the nineteenth of December.",
+        "Next on Qatar Qurious: how fines, settlements and points really work."
+      ],
+      "tradeoff": "The actual numbers haven't been published yet. The executive regulation will set them, and they can differ between types of vehicle.",
+      "sources": [
+        "Law No. 19 of 2026 promulgating the Traffic Law, Official Gazette Issue 22, 18 Nov 2026 (Traffic Law Arts. 60 and 71 and the settlement schedule)",
+        "Ministry of Interior via QNA and Gulf Times, 18 Nov 2026 (effective date; first phase of minimum and maximum highway limits)"
+      ],
+      "checked": "2 Dec 2026"
+    },
+    {
+      "n": "EP10",
+      "id": "ep10",
+      "title": "Settle, pay, lose points: how Qatar's new traffic fines work",
+      "youtube_title": "Settle, Pay, Lose Points: How Qatar's New Traffic Fines Work",
+      "youtube_id": "XlIz-WgV36A",
+      "date": "Tue 15 Dec 2026",
+      "published": "2026-12-15T16:00:00+03:00",
+      "summary": "Under Qatar's new Traffic Law, many offences can be settled instead of going to court: you pay the amount in the settlement schedule, the case is closed, and the authority may take off up to half if you pay within thirty days. Settling doesn't remove the points, though: reach fourteen points and your licence is withdrawn for three months, and it all starts on the nineteenth of December.",
+      "transcript": [
+        "Got a traffic violation in Qatar? For many offences, the new law lets you settle instead of going to court.",
+        "You pay the amount set in the law's settlement schedule, and the case is closed.",
+        "Pay within thirty days, and the authority may take off up to half.",
+        "Don't pay, and the case goes to the Public Prosecution. Unpaid amounts can also hold up renewing your licence or registration.",
+        "The catch: settling closes the case, but the points still count. Running a red light: a six-thousand-riyal settlement, and seven points.",
+        "Reach fourteen points, and your licence is withdrawn for three months.",
+        "Each time after that, the bar drops: twelve points, then ten, then eight, with longer withdrawals. The fifth time, it takes just six, and the licence is withdrawn permanently.",
+        "Go a year without a new offence, and your points are wiped. The number of withdrawals stays on record. It all starts on the nineteenth of December.",
+        "Next on Qatar Qurious: e-scooters, licences and pedestrians."
+      ],
+      "tradeoff": "Settling closes the case, but the points still count.",
+      "sources": [
+        "Law No. 19 of 2026 promulgating the Traffic Law, Official Gazette Issue 22, 18 Nov 2026 (Traffic Law Arts. 79, 105–107, 123–124, the points table and the settlement schedule)",
+        "Ministry of Interior via QNA, 18 Nov 2026 (effective date)"
+      ],
+      "checked": "1 Dec 2026"
     }
   ],
   "coming": [
     {
-      "n": "EP9",
-      "title": "Why driving too slowly is now an offence",
-      "date": "Mon 14 Dec"
-    },
-    {
-      "n": "EP10",
-      "title": "How fines, settlements and points really work",
-      "date": "Tue 15 Dec"
-    },
-    {
       "n": "EP11",
       "title": "E-scooters, licences and pedestrians",
       "date": "Wed 16 Dec"
+    },
+    {
+      "n": "EP12",
+      "title": "What changes on 19 December",
+      "date": "Fri 18 Dec"
+    },
+    {
+      "n": "EP13",
+      "title": "Where Qatar's waste goes",
+      "date": "Sat 19 Dec"
     }
   ]
 }
