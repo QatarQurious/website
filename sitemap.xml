@@ -73,5 +73,12 @@
       <video:player_loc>https://www.youtube.com/embed/XlIz-WgV36A</video:player_loc>
       <video:publication_date>2026-12-15T16:00:00+03:00</video:publication_date>
     </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/luuCdsqF6lc/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>E-Scooters, Licences and Pedestrians: Qatar&#x27;s New Rules</video:title>
+      <video:description>Under Qatar&#x27;s new Traffic Law, e-scooters must be registered and carry a plate issued by the authority, riders keep right and wear a helmet, and an unregistered scooter carries a one-thousand-riyal settlement. How registration works and what the plates look like had not been published when we checked. Licences start at eighteen for a car and twenty-one for a motorcycle, a heavy vehicle or a public-service vehicle, and pedestrians must use the nearest crossing and follow the lights. It all starts on the nineteenth of December.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/luuCdsqF6lc</video:player_loc>
+      <video:publication_date>2026-12-16T16:00:00+03:00</video:publication_date>
+    </video:video>
   </url>
 </urlset>
