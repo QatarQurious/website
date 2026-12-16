@@ -283,14 +283,36 @@
         "Ministry of Interior via QNA, 18 Nov 2026 (effective date)"
       ],
       "checked": "1 Dec 2026"
+    },
+    {
+      "n": "EP11",
+      "id": "ep11",
+      "title": "E-scooters, licences and pedestrians: Qatar's new rules",
+      "youtube_title": "E-Scooters, Licences and Pedestrians: Qatar's New Rules",
+      "youtube_id": "luuCdsqF6lc",
+      "date": "Wed 16 Dec 2026",
+      "published": "2026-12-16T16:00:00+03:00",
+      "summary": "Under Qatar's new Traffic Law, e-scooters must be registered and carry a plate issued by the authority, riders keep right and wear a helmet, and an unregistered scooter carries a one-thousand-riyal settlement. How registration works and what the plates look like had not been published when we checked. Licences start at eighteen for a car and twenty-one for a motorcycle, a heavy vehicle or a public-service vehicle, and pedestrians must use the nearest crossing and follow the lights. It all starts on the nineteenth of December.",
+      "transcript": [
+        "Ride an e-scooter in Qatar? Under the new Traffic Law, it must be registered before it goes on the road, and carry a plate issued by the authority.",
+        "Riders keep right, stay in the cycle lane where there is one, and keep both hands on the handlebar.",
+        "Helmets for rider and passenger, a reflective vest for scooter riders, and no passengers unless it's built for one.",
+        "An unregistered scooter carries a one-thousand-riyal settlement. Break these rules, and the scooter can be impounded for up to ninety days.",
+        "The catch: how registration works, and what the plates look like, will come in the executive regulation and a ministerial decision. Neither is out yet.",
+        "Licences: eighteen for a car; twenty-one for a motorcycle, a heavy vehicle or a public-service vehicle like a taxi.",
+        "Qatari seventeen-year-olds can be granted a temporary learner licence for a car, with a licensed companion aged eighteen or over.",
+        "On foot: use the nearest crossing where there is one, and follow the pedestrian lights. Each carries a five-hundred-riyal settlement. It all starts on the nineteenth of December.",
+        "Next on Qatar Qurious: the full guide to Qatar's new Traffic Law."
+      ],
+      "tradeoff": "How e-scooter registration works, and what the plates look like, had not been published when we checked.",
+      "sources": [
+        "Law No. 19 of 2026 promulgating the Traffic Law, Official Gazette Issue 22, 18 Nov 2026 (Traffic Law Arts. 7, 15, 36–37, 55, 68–69, 77 and 99, and the settlement schedule)",
+        "Ministry of Interior via QNA, 18 Nov 2026 (effective date)"
+      ],
+      "checked": "2 Dec 2026"
     }
   ],
   "coming": [
-    {
-      "n": "EP11",
-      "title": "E-scooters, licences and pedestrians",
-      "date": "Wed 16 Dec"
-    },
     {
       "n": "EP12",
       "title": "What changes on 19 December",
@@ -300,6 +322,11 @@
       "n": "EP13",
       "title": "Where Qatar's waste goes",
       "date": "Sat 19 Dec"
+    },
+    {
+      "n": "EP14",
+      "title": "How Qatar swaps summer for winter",
+      "date": "Mon 21 Dec"
     }
   ]
 }
