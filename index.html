@@ -462,10 +462,10 @@ header.top nav a:hover::after{width:100%}
 .scr.sub b{font:800 52px/1 Poppins,sans-serif}
 .scr.sub i{font:500 20px 'JetBrains Mono',monospace;font-style:normal;color:var(--gold-t)}
 .scr:focus-visible{outline:none}.scr:focus-visible .panel{box-shadow:0 0 0 6px var(--gold)}
-#intro{position:absolute;left:0;right:0;top:13vh;text-align:left;color:var(--cream);padding:0 5vw;pointer-events:none;text-shadow:0 2px 6px rgba(20,26,32,.55),0 2px 28px rgba(20,26,32,.55)}
+#intro{position:absolute;left:0;right:0;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center;text-align:left;color:var(--cream);padding:0 5vw;pointer-events:none;text-shadow:0 2px 6px rgba(20,26,32,.55),0 2px 28px rgba(20,26,32,.55)}
 #intro h1{font-size:clamp(34px,5vw,72px);font-weight:800;letter-spacing:-.01em;line-height:1.04}
 #intro p{margin:18px 0 0;max-width:26em;font-size:clamp(16px,1.6vw,21px);color:#FFF0CC}
-#intro .go{position:absolute;left:0;right:0;text-align:center;top:calc(100vh - 13vh - 13vh - 70px);display:flex;flex-direction:column;align-items:center;margin-top:0;font:500 12px 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--cream)}
+#intro .go{position:absolute;left:0;right:0;text-align:center;top:calc(87vh - 70px);display:flex;flex-direction:column;align-items:center;margin-top:0;font:500 12px 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--cream)}
 #intro .go i{display:block;width:2px;height:34px;margin-top:10px;background:linear-gradient(var(--gold),transparent);animation:drip 1.8s ease-in-out infinite}
 @keyframes drip{0%{transform:scaleY(.2);transform-origin:top}60%{transform:scaleY(1);transform-origin:top}100%{transform:scaleY(1);transform-origin:bottom;opacity:0}}
 #dots{position:absolute;right:max(14px,2.2vw);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:6px;z-index:5}
@@ -473,7 +473,7 @@ header.top nav a:hover::after{width:100%}
 #dots button::after{content:"";position:absolute;left:7px;top:7px;width:8px;height:8px;border-radius:50%;background:rgba(254,251,247,.35);transition:all .25s}
 #dots button[aria-current=true]::after{background:var(--gold);transform:scale(1.5)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-@media(max-width:700px){#dots{display:none}#intro{top:15vh}}
+@media(max-width:700px){#dots{display:none}#intro .go{top:calc(89vh - 70px)}}
 
 /* after the drive */
 section.s{padding:104px 5vw;scroll-margin-top:60px}
