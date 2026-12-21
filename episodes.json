@@ -310,23 +310,86 @@
         "Ministry of Interior via QNA, 18 Nov 2026 (effective date)"
       ],
       "checked": "2 Dec 2026"
+    },
+    {
+      "n": "EP12",
+      "id": "ep12",
+      "title": "Qatar's new Traffic Law: what changes on 19 December",
+      "youtube_title": "Qatar's New Traffic Law: What Changes on 19 December",
+      "youtube_id": "VoIyfgea__4",
+      "date": "Fri 18 Dec 2026",
+      "published": "2026-12-18T10:00:29+03:00",
+      "summary": "Qatar's new Traffic Law comes into force on the nineteenth of December, and licences you already hold stay valid until they expire. This recap covers phones, children in cars, speed, e-scooters, and settlements and points, while the actual speed limits and how scooter registration works will come later in an executive regulation and ministry decisions.",
+      "transcript": [
+        "On the nineteenth of December, Qatar's new Traffic Law comes into force. Licences you already hold stay valid until they expire.",
+        "Phones: don't hold or use one by hand while driving. Your car can be impounded for up to ninety days.",
+        "Children under ten can't sit in the front seats. And never leave a child under thirteen in a car without an adult.",
+        "Speed: stay below the maximum, and above the minimum. Driving so slowly that you block traffic is now an offence.",
+        "E-scooters must be registered and carry a plate. Riders need a helmet, and both hands on the handlebar.",
+        "Pay a settlement within thirty days, and the authority may take off up to half. But the points still count: reach fourteen, and your licence is withdrawn for three months.",
+        "The catch: the actual speed limits, and how scooter registration works, aren't published yet. They'll come in an executive regulation and ministry decisions.",
+        "If your case is specific, check it with the Ministry of Interior. The full guide is on our channel.",
+        "Next on Qatar Qurious: where Qatar's waste goes."
+      ],
+      "tradeoff": "The actual speed limits, and how scooter registration works, aren't published yet. They'll come in an executive regulation and ministry decisions.",
+      "sources": [
+        "Law No. 19 of 2026 promulgating the Traffic Law, Official Gazette Issue 22, 18 Nov 2026 (promulgating law Art. 2; Traffic Law Arts. 55, 60–62, 64, 69, 71, 77, 79, 99, 123–125, the points table and the settlement schedule)",
+        "Ministry of Interior via QNA, 18 Nov 2026 (effective date)"
+      ],
+      "checked": "2 Dec 2026"
+    },
+    {
+      "n": "EP13",
+      "id": "ep13",
+      "title": "Where does Qatar's waste go?",
+      "youtube_title": "Where Does Qatar's Waste Go?",
+      "youtube_id": "nrjPPSVUjr0",
+      "date": "Sat 19 Dec 2026",
+      "published": "2026-12-19T10:00:31+03:00",
+      "summary": "Municipal solid waste from Qatar's homes and businesses is collected, squeezed down at one of five transfer stations and trucked south to Mesaieed, where part goes to a waste-to-energy centre and the rest to a landfill. At the centre a giant spinning drum sorts it by size: the smallest bits become compost, plastic and metal go to recycling factories, and the biggest pieces are burned to make electricity.",
+      "transcript": [
+        "Municipal solid waste in Qatar!",
+        "You tie the bag, drop it in the bin…",
+        "…and it's gone. But where does it actually go?",
+        "Contracted collection companies pick it up…",
+        "…from homes and businesses…",
+        "…and carry it to one of five transfer stations,",
+        "…where it's squeezed down and loaded onto bigger trucks.",
+        "Then it heads south to Mesaieed, where it splits: part goes to a waste-to-energy centre, the rest to a landfill.",
+        "At the centre, a giant spinning drum sorts everything by size.",
+        "The smallest bits are turned into compost for parks and farms.",
+        "The middle-sized pieces are picked over for plastic and metal, which go to recycling factories.",
+        "The biggest pieces, plus whatever's left after sorting, are burned…",
+        "…to make electricity: enough to run the centre, with the rest sent to the grid.",
+        "The catch: only about half of the waste from Qatar's homes and businesses goes through that centre.",
+        "The rest goes to landfill, and so does the ash from what's burned.",
+        "Next on Qatar Qurious: how Qatar swaps summer for winter."
+      ],
+      "tradeoff": "Only about half of the waste from Qatar's homes and businesses goes through that centre. The rest goes to landfill, and so does the ash from what's burned.",
+      "sources": [
+        "State of Qatar Open Data, \"Incoming Waste by Type and Waste Management Facility\" (2023 domestic waste)",
+        "Ministry of Municipality via QNA, 1 Jun 2025, and The Peninsula, 29 Jun 2025 and 5 Jan 2025 (centre process, sorting sizes, compost, recyclables, intake figures)",
+        "Keppel Seghers (operator) and The Peninsula, 22 Sep 2014 (plant design and what happens to waste left after sorting)",
+        "Gulf Times, 21 Sep 2014, and MEED (power and landfill)"
+      ],
+      "checked": "13 Dec 2026"
     }
   ],
   "coming": [
     {
-      "n": "EP12",
-      "title": "What changes on 19 December",
-      "date": "Fri 18 Dec"
-    },
-    {
-      "n": "EP13",
-      "title": "Where Qatar's waste goes",
-      "date": "Sat 19 Dec"
-    },
-    {
       "n": "EP14",
       "title": "How Qatar swaps summer for winter",
       "date": "Mon 21 Dec"
+    },
+    {
+      "n": "EP15",
+      "title": "How does the internet reach Qatar?",
+      "date": "Wed 23 Dec"
+    },
+    {
+      "n": "EP16",
+      "title": "Does thunder really bring desert truffles?",
+      "date": "Fri 25 Dec"
     }
   ]
 }
