@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://qatarqurious.com/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <video:video>
       <video:thumbnail_loc>https://qatarqurious.com/thumbs/ep1.jpg</video:thumbnail_loc>
       <video:title>Where Does Qatar&#x27;s Tap Water Come From?</video:title>
@@ -79,6 +79,20 @@
       <video:description>Under Qatar&#x27;s new Traffic Law, e-scooters must be registered and carry a plate issued by the authority, riders keep right and wear a helmet, and an unregistered scooter carries a one-thousand-riyal settlement. How registration works and what the plates look like had not been published when we checked. Licences start at eighteen for a car and twenty-one for a motorcycle, a heavy vehicle or a public-service vehicle, and pedestrians must use the nearest crossing and follow the lights. It all starts on the nineteenth of December.</video:description>
       <video:player_loc>https://www.youtube.com/embed/luuCdsqF6lc</video:player_loc>
       <video:publication_date>2026-12-16T16:00:00+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/VoIyfgea__4/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Qatar&#x27;s New Traffic Law: What Changes on 19 December</video:title>
+      <video:description>Qatar&#x27;s new Traffic Law comes into force on the nineteenth of December, and licences you already hold stay valid until they expire. This recap covers phones, children in cars, speed, e-scooters, and settlements and points, while the actual speed limits and how scooter registration works will come later in an executive regulation and ministry decisions.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/VoIyfgea__4</video:player_loc>
+      <video:publication_date>2026-12-18T10:00:29+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/nrjPPSVUjr0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Where Does Qatar&#x27;s Waste Go?</video:title>
+      <video:description>Municipal solid waste from Qatar&#x27;s homes and businesses is collected, squeezed down at one of five transfer stations and trucked south to Mesaieed, where part goes to a waste-to-energy centre and the rest to a landfill. At the centre a giant spinning drum sorts it by size: the smallest bits become compost, plastic and metal go to recycling factories, and the biggest pieces are burned to make electricity.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/nrjPPSVUjr0</video:player_loc>
+      <video:publication_date>2026-12-19T10:00:31+03:00</video:publication_date>
     </video:video>
   </url>
 </urlset>
