@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://qatarqurious.com/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <video:video>
       <video:thumbnail_loc>https://qatarqurious.com/thumbs/ep1.jpg</video:thumbnail_loc>
       <video:title>Where Does Qatar&#x27;s Tap Water Come From?</video:title>
@@ -93,6 +93,13 @@
       <video:description>Municipal solid waste from Qatar&#x27;s homes and businesses is collected, squeezed down at one of five transfer stations and trucked south to Mesaieed, where part goes to a waste-to-energy centre and the rest to a landfill. At the centre a giant spinning drum sorts it by size: the smallest bits become compost, plastic and metal go to recycling factories, and the biggest pieces are burned to make electricity.</video:description>
       <video:player_loc>https://www.youtube.com/embed/nrjPPSVUjr0</video:player_loc>
       <video:publication_date>2026-12-19T10:00:31+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/ovA-FgVIAJ8/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>How Does Qatar Swap Summer for Winter?</video:title>
+      <video:description>Around 21 December, Qatar has its shortest day: about ten and a half hours of light, because of the tilt of the Earth. In June the noon sun is nearly overhead; in December it is under halfway up the sky, so summer afternoons average over forty degrees and winter months under twenty.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/ovA-FgVIAJ8</video:player_loc>
+      <video:publication_date>2026-12-21T16:00:11+03:00</video:publication_date>
     </video:video>
   </url>
 </urlset>
