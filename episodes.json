@@ -373,14 +373,50 @@
         "Gulf Times, 21 Sep 2014, and MEED (power and landfill)"
       ],
       "checked": "13 Dec 2026"
+    },
+    {
+      "n": "EP14",
+      "id": "ep14",
+      "title": "How does Qatar swap summer for winter?",
+      "youtube_title": "How Does Qatar Swap Summer for Winter?",
+      "youtube_id": "ovA-FgVIAJ8",
+      "date": "Mon 21 Dec 2026",
+      "published": "2026-12-21T16:00:11+03:00",
+      "summary": "Around 21 December, Qatar has its shortest day: about ten and a half hours of light, because of the tilt of the Earth. In June the noon sun is nearly overhead; in December it is under halfway up the sky, so summer afternoons average over forty degrees and winter months under twenty.",
+      "transcript": [
+        "Summer and winter in Qatar!",
+        "This is a country that has topped fifty degrees…",
+        "…and dropped to one point five: the coldest ever recorded here.",
+        "So how does Qatar swap summer for winter? It's the tilt.",
+        "In June, the noon sun is nearly overhead.",
+        "In December, it's under halfway up the sky.",
+        "Around December twenty-first comes the shortest day: about ten and a half hours of light.",
+        "Less sun, less heat: summer afternoons average over forty degrees; winter months, under twenty.",
+        "Summer brings dusty shamal winds from the north-west.",
+        "Then in August, the wind turns easterly, off the sea, and the air gets sticky.",
+        "Long before forecasts, people here read the stars. When Suhail rises in late August, the worst heat is said to be ending.",
+        "And the shortest day falls inside Al Murabba'aniya: thirty-nine traditional days of winter from early December.",
+        "The catch: winter isn't all blue skies. December and January bring the most fog…",
+        "…and winter shamals whip up dust and rough seas.",
+        "The good news? From the shortest day on, every day gets a little longer.",
+        "Next on Qatar Qurious: how does the internet reach Qatar?"
+      ],
+      "tradeoff": "Winter isn't all blue skies. December and January bring the most fog, and winter shamals whip up dust and rough seas.",
+      "sources": [
+        "US Naval Observatory seasons table, via the US National Weather Service (solstice)",
+        "The Peninsula, 21 Dec 2016 (day length and sun height in Doha)",
+        "Qatar Meteorology Department director, Climate Exchange (temperatures, shamal)",
+        "The Peninsula, 31 Jul 2026 and 30 Nov 2025 (Met Department August and December guides)",
+        "Gulf News, 2010, and The Peninsula, 22 Sep 2014 (July 2010 high)",
+        "Gulf Times, 5 Feb 2017 (record low, Abu Samra)",
+        "Gulf Times (Met Department on fog)",
+        "Qatar Calendar House via Gulf Times, Aug 2025 (Suhail)",
+        "Marhaba, 7 Dec 2025 (Met Department on Al Murabba'aniya)"
+      ],
+      "checked": "5 Dec 2026"
     }
   ],
   "coming": [
-    {
-      "n": "EP14",
-      "title": "How Qatar swaps summer for winter",
-      "date": "Mon 21 Dec"
-    },
     {
       "n": "EP15",
       "title": "How does the internet reach Qatar?",
@@ -390,6 +426,11 @@
       "n": "EP16",
       "title": "Does thunder really bring desert truffles?",
       "date": "Fri 25 Dec"
+    },
+    {
+      "n": "EP17",
+      "title": "Why do the world's tallest flamingos visit Qatar?",
+      "date": "Sat 26 Dec"
     }
   ]
 }
