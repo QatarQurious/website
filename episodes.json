@@ -414,14 +414,50 @@
         "Marhaba, 7 Dec 2025 (Met Department on Al Murabba'aniya)"
       ],
       "checked": "5 Dec 2026"
+    },
+    {
+      "n": "EP15",
+      "id": "ep15",
+      "title": "How does the internet reach Qatar?",
+      "youtube_title": "How Does the Internet Reach Qatar?",
+      "youtube_id": "qqTXPXz240Q",
+      "date": "Wed 23 Dec 2026",
+      "published": "2026-12-23T16:00:07+03:00",
+      "summary": "Your video call to family abroad mostly doesn't go through space but along the seabed, in undersea cables that carry around ninety-nine percent of the world's internet traffic, the UN's telecoms agency says. One of Qatar's cables, AAE-1, came ashore in 2016, and its consortium describes it as about twenty-five thousand kilometres long.",
+      "transcript": [
+        "Qatar's undersea internet cables!",
+        "Your video call to family abroad…",
+        "…how does it actually leave Qatar?",
+        "Mostly not through space, but along the seabed.",
+        "Undersea cables carry around ninety-nine percent of the world's internet traffic, the UN's telecoms agency says.",
+        "Out at sea, a cable is about as wide as a garden hose,",
+        "with glass fibres inside that carry data as light.",
+        "Near the shore, it's wrapped in steel and buried in the seabed.",
+        "One of Qatar's cables, AAE-1, came ashore in 2016.",
+        "Ooredoo is one of the companies behind it, and its consortium describes it as about twenty-five thousand kilometres long,",
+        "linking Asia, Africa and Europe.",
+        "On land, a landing station passes the traffic to local networks,",
+        "such as those of Qatar's two main operators, Ooredoo and Vodafone Qatar.",
+        "The catch: around two hundred cable faults happen worldwide each year, mostly from fishing gear and anchors.",
+        "In the shallow Gulf, ships and boats work right above the cables.",
+        "A repair needs a special ship, and getting started can take weeks.",
+        "The good news: networks use several cables, so if one breaks, traffic can shift to the others.",
+        "Next on Qatar Qurious: does thunder really bring desert truffles?"
+      ],
+      "tradeoff": "Around two hundred cable faults happen worldwide each year, mostly from fishing gear and anchors. In the shallow Gulf, ships and boats work right above the cables. A repair needs a special ship, and getting started can take weeks. The good news: networks use several cables, so if one breaks, traffic can shift to the others.",
+      "sources": [
+        "International Telecommunication Union, \"Submarine cable resilience\" (share of traffic), and ITU with the International Cable Protection Committee (cable faults)",
+        "TeleGeography, Submarine Cable FAQ and \"What happens when submarine cables break\"",
+        "Tim Stronge, TeleGeography, written testimony to US House subcommittees, 20 Nov 2025 (burial, repairs)",
+        "AAE-1 consortium, aaeone.com",
+        "The Peninsula, 17 Jul 2016 (AAE-1 landing in Qatar)",
+        "Communications Regulatory Authority, 20 Jul 2026, Decision No. (12) of 2026 (access terms), and its 2024 consultation document on cable landing stations (operators)",
+        "Encyclopaedia Britannica (depth of the Gulf)"
+      ],
+      "checked": "6 Dec 2026"
     }
   ],
   "coming": [
-    {
-      "n": "EP15",
-      "title": "How does the internet reach Qatar?",
-      "date": "Wed 23 Dec"
-    },
     {
       "n": "EP16",
       "title": "Does thunder really bring desert truffles?",
@@ -431,6 +467,11 @@
       "n": "EP17",
       "title": "Why do the world's tallest flamingos visit Qatar?",
       "date": "Sat 26 Dec"
+    },
+    {
+      "n": "EP18",
+      "title": "How were Qatar's tunnels dug?",
+      "date": "Mon 28 Dec"
     }
   ]
 }
