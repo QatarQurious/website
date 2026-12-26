@@ -115,5 +115,12 @@
       <video:player_loc>https://www.youtube.com/embed/p2aDkOLefss</video:player_loc>
       <video:publication_date>2026-12-25T10:00:00+03:00</video:publication_date>
     </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/WJWugut3isg/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Why Do the World&#x27;s Tallest Flamingos Visit Qatar?</video:title>
+      <video:description>Greater flamingos, the tallest flamingo species, spend the winter in Qatar&#x27;s shallow water and are easiest to see from November to April, for example around Bin Ghanam Island near Al Khor. What draws them is food: tiny shrimp and algae in shallow water and soft mud. Chicks ringed at Lake Urmia, in Iran, had turned up in Qatar by 1975, and flamingos have been recorded here in every month of the year.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/WJWugut3isg</video:player_loc>
+      <video:publication_date>2026-12-26T10:00:00+03:00</video:publication_date>
+    </video:video>
   </url>
 </urlset>
