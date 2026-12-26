@@ -502,14 +502,49 @@
         "Gulf Times, 29 Dec 2025 (price)"
       ],
       "checked": "14 Dec 2026"
+    },
+    {
+      "n": "EP17",
+      "id": "ep17",
+      "title": "Why do the world's tallest flamingos visit Qatar?",
+      "youtube_title": "Why Do the World's Tallest Flamingos Visit Qatar?",
+      "youtube_id": "WJWugut3isg",
+      "date": "Sat 26 Dec 2026",
+      "published": "2026-12-26T10:00:00+03:00",
+      "summary": "Greater flamingos, the tallest flamingo species, spend the winter in Qatar's shallow water and are easiest to see from November to April, for example around Bin Ghanam Island near Al Khor. What draws them is food: tiny shrimp and algae in shallow water and soft mud. Chicks ringed at Lake Urmia, in Iran, had turned up in Qatar by 1975, and flamingos have been recorded here in every month of the year.",
+      "transcript": [
+        "Flamingos in Qatar! So why do they come every winter?",
+        "These are greater flamingos, the tallest flamingos in the world.",
+        "They're easiest to see from November to April, for example around Bin Ghanam Island, near Al Khor.",
+        "They come in their hundreds, and they're not alone: bee-eaters, hoopoes and oystercatchers pass through too.",
+        "What draws them is food: shallow water and soft mud, with tiny shrimp and algae.",
+        "A flamingo eats with its head upside down, sweeping it from side to side.",
+        "Its tongue pumps water through the bill, and comb-like edges trap the food.",
+        "That food also paints the bird. Its pigments turn the feathers pink, while the young are still grey-brown.",
+        "So where do they come from? Decades ago, scientists put rings on flamingo chicks at Lake Urmia, in Iran.",
+        "By 1975, three of those birds had turned up here in Qatar.",
+        "And flamingos tracked from Abu Dhabi have flown north to Iran, and on to Kazakhstan.",
+        "Not all of them leave. Flamingos have been recorded in Qatar in every month of the year.",
+        "The catch: what looks like empty mud is their dinner table. Hunting them isn't allowed, and the Environment Ministry asks people not to disturb flocks.",
+        "So why Qatar? A warm winter, with dinner in the mud.",
+        "Next on Qatar Qurious: how were Qatar's tunnels dug?"
+      ],
+      "tradeoff": "What looks like empty mud is their dinner table. Hunting them isn't allowed, and the Environment Ministry asks people not to disturb flocks.",
+      "sources": [
+        "Visit Qatar (season, Bin Ghanam Island, numbers)",
+        "Qatar Bird Observation Group (records through the year)",
+        "Smithsonian National Zoo (height, feeding, colour)",
+        "Environment Agency Abu Dhabi (diet, young birds)",
+        "D. A. Scott, The Birds of Lake Orumiyeh, 2001 (ringed birds found in Qatar)",
+        "Gulf News and Argos (flamingos tracked from Abu Dhabi)",
+        "Al Sharq, 11 Oct 2026 (Environment Ministry: flocks and hunting rules)",
+        "QNA, 9 May 2026 (other migratory birds)",
+        "Birds of the World (movements)"
+      ],
+      "checked": "13 Dec 2026"
     }
   ],
   "coming": [
-    {
-      "n": "EP17",
-      "title": "Why do the world's tallest flamingos visit Qatar?",
-      "date": "Sat 26 Dec"
-    },
     {
       "n": "EP18",
       "title": "How were Qatar's tunnels dug?",
@@ -519,6 +554,11 @@
       "n": "EP19",
       "title": "Can sand really sing?",
       "date": "Fri 1 Jan"
+    },
+    {
+      "n": "EP20",
+      "title": "What's 15 times bigger than Doha?",
+      "date": "Sat 2 Jan"
     }
   ]
 }
