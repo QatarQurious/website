@@ -455,14 +455,56 @@
         "Encyclopaedia Britannica (depth of the Gulf)"
       ],
       "checked": "6 Dec 2026"
+    },
+    {
+      "n": "EP16",
+      "id": "ep16",
+      "title": "Does thunder really bring desert truffles?",
+      "youtube_title": "Does Thunder Really Bring Desert Truffles?",
+      "youtube_id": "p2aDkOLefss",
+      "date": "Fri 25 Dec 2026",
+      "published": "2026-12-25T10:00:00+03:00",
+      "summary": "An old Arabic name for the desert truffle is \"daughter of thunder\", and in Qatar, where it is called fagga, many believe November's lightning creates it. We found no study showing that lightning grows truffles. What research does track is rain, and a partner shrub called ragroug, which Qatar's government Gene Bank lists as critically endangered. Gulf cooks use truffles in rice dishes like machboos, and one box of Saudi white truffles reached 3,200 riyals at Souq Waqif last season.",
+      "transcript": [
+        "The desert truffle! Does thunder really bring it?",
+        "In Qatar it's fagga, and many believe November's lightning creates it.",
+        "There's even an old Arabic name for it: daughter of thunder.",
+        "Lightning does add nitrogen to rain. We found no study showing it grows truffles.",
+        "What research does track is rain. In Algeria's Sahara, more autumn rain meant more truffles.",
+        "It also needs a partner: ragroug, nicknamed the desert sunflower, from the rockrose family.",
+        "The two help each other. Fungal threads wrap around and into its roots, drawing water and minerals to the plant.",
+        "In return, the shrub feeds the fungus sugar, made from sunlight.",
+        "So after the autumn and winter rains, hunters across the Gulf look near ragroug for cracks in the sand.",
+        "So why the hunt? For the pot. Gulf cooks use them in rice dishes like machboos, and they add some protein and fibre too.",
+        "You may hear they can heal all sorts of things. We found no strong proof, so enjoy them as food.",
+        "But leave the shrub alone. Qatar's government Gene Bank lists it as critically endangered.",
+        "This season, widespread rain came on the ninth of November.",
+        "The catch: dry years bring few, and many sold here are imported.",
+        "Last season, one box of Saudi white truffles reached 3,200 riyals at Souq Waqif.",
+        "Why so costly? They're gathered from the wild, the season is short, and rain decides how many there are.",
+        "So does thunder bring truffles? It brings the storm. The rain does the work.",
+        "Next on Qatar Qurious: why do the world's tallest flamingos visit Qatar?"
+      ],
+      "tradeoff": "Dry years bring few, and many sold here are imported.",
+      "sources": [
+        "Al Yaum and ArabiaWeather (the name and the lightning belief)",
+        "The Peninsula, 9 Dec 2016, and QScience, 2011 (truffles in Qatar, the partner plant)",
+        "Australian National Botanic Gardens (lightning and nitrogen)",
+        "Bradai et al., International Journal of Biometeorology, 2015 (rain and truffles in Algeria)",
+        "Journal of Fungi, 2022, and New Phytologist, 2021 (the root partnership)",
+        "UAE Flora and e-Nature (the plant and its habitat)",
+        "Qatar Gene Bank, record 438 (critically endangered listing)",
+        "Al Sharq, 9 Nov 2026 (rain)",
+        "The Peninsula, 12 Feb 2024 (imports, machboos)",
+        "Saudipedia (rice dishes)",
+        "Published nutrition studies from Libya and Saudi Arabia (protein and fibre)",
+        "The Peninsula, 22 Feb 2024, and Seasoned Traveller (supply and price range)",
+        "Gulf Times, 29 Dec 2025 (price)"
+      ],
+      "checked": "14 Dec 2026"
     }
   ],
   "coming": [
-    {
-      "n": "EP16",
-      "title": "Does thunder really bring desert truffles?",
-      "date": "Fri 25 Dec"
-    },
     {
       "n": "EP17",
       "title": "Why do the world's tallest flamingos visit Qatar?",
@@ -472,6 +514,11 @@
       "n": "EP18",
       "title": "How were Qatar's tunnels dug?",
       "date": "Mon 28 Dec"
+    },
+    {
+      "n": "EP19",
+      "title": "Can sand really sing?",
+      "date": "Fri 1 Jan"
     }
   ]
 }
