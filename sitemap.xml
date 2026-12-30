@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://qatarqurious.com/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <video:video>
       <video:thumbnail_loc>https://qatarqurious.com/thumbs/ep1.jpg</video:thumbnail_loc>
       <video:title>Where Does Qatar&#x27;s Tap Water Come From?</video:title>
@@ -121,6 +121,13 @@
       <video:description>Greater flamingos, the tallest flamingo species, spend the winter in Qatar&#x27;s shallow water and are easiest to see from November to April, for example around Bin Ghanam Island near Al Khor. What draws them is food: tiny shrimp and algae in shallow water and soft mud. Chicks ringed at Lake Urmia, in Iran, had turned up in Qatar by 1975, and flamingos have been recorded here in every month of the year.</video:description>
       <video:player_loc>https://www.youtube.com/embed/WJWugut3isg</video:player_loc>
       <video:publication_date>2026-12-26T10:00:00+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/upG2dDqP-8c/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>What&#x27;s Under Qatar? A Lift Ride Through Its Tunnels</video:title>
+      <video:description>A lift ride down through Qatar&#x27;s tunnels: the Metro at twenty metres, cars at twenty-five, Msheireb station at forty, a sewage tunnel at sixty, and one that runs ten kilometres out under the sea. On the roads alone, Ashghal counts a hundred and forty-three tunnels, and the Metro tunnels pass under buildings in places.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/upG2dDqP-8c</video:player_loc>
+      <video:publication_date>2026-12-28T16:00:09+03:00</video:publication_date>
     </video:video>
   </url>
 </urlset>
