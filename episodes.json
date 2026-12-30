@@ -542,22 +542,61 @@
         "Birds of the World (movements)"
       ],
       "checked": "13 Dec 2026"
+    },
+    {
+      "n": "EP18",
+      "id": "ep18",
+      "title": "What's under Qatar? A lift ride through its tunnels",
+      "youtube_title": "What's Under Qatar? A Lift Ride Through Its Tunnels",
+      "youtube_id": "upG2dDqP-8c",
+      "date": "Mon 28 Dec 2026",
+      "published": "2026-12-28T16:00:09+03:00",
+      "summary": "A lift ride down through Qatar's tunnels: the Metro at twenty metres, cars at twenty-five, Msheireb station at forty, a sewage tunnel at sixty, and one that runs ten kilometres out under the sea. On the roads alone, Ashghal counts a hundred and forty-three tunnels, and the Metro tunnels pass under buildings in places.",
+      "transcript": [
+        "Tunnels under Qatar!",
+        "There's a whole world beneath your feet. On the roads alone, Ashghal counts a hundred and forty-three tunnels, built in ten years. The Metro has two on every line, side by side. And at least three giant ones are just for water and waste. Let's take the lift down.",
+        "Twenty metres down: the Metro. Twenty-one machines dug its tunnels, each longer than a football pitch. A spinning head cuts the rock, and behind it, the machine builds the wall, ring by ring.",
+        "So does the Metro run under buildings? In places, yes. In West Bay, two machines passed right under a tower's car park, while sensors watched the building above for the slightest movement.",
+        "They had names, too, like Al Khor and Al Wakra. One of them, Al Bidda, got flooded. It was recovered, cleaned and repaired in three months.",
+        "Twenty-five metres down: cars. Ashghal describes the Al Rayyan Road tunnel as Qatar's longest and deepest two-way tunnel: a kilometre and a half.",
+        "Forty metres down: Msheireb station. The hole was about the size of five football pitches, and emptying it took around seventy thousand truck trips.",
+        "Sixty metres down: a tunnel for what you flush. It runs thirteen kilometres, and it's sloped, so gravity does the work.",
+        "And one goes out under the sea. Ten kilometres from shore, about fifteen metres below the seabed, with only one way in. It was built to carry rain and groundwater out to the Gulf.",
+        "There's no GPS down there. So surveyors steered with prisms and gyroscopes. After ten kilometres, they came out about twenty centimetres off.",
+        "The catch: water. Souq Waqif's Metro station was dug from above. With about two metres left to dig, they hit a hidden gap in the limestone. The water they had to pump out doubled, to about ten Olympic pools a day.",
+        "They filled the gap with grout, raised the floor, and finished the station.",
+        "So next time you're walking through Doha, remember how much is going on below.",
+        "Next on Qatar Qurious: there's a sound coming from the desert. Can sand really sing?"
+      ],
+      "tradeoff": "Water. Souq Waqif's Metro station was dug from above. With about two metres left to dig, they hit a hidden gap in the limestone. The water they had to pump out doubled, to about ten Olympic pools a day.",
+      "sources": [
+        "Ashghal, projects manager to QNA, in Al Sharq, 21 Mar 2023 (road tunnels)",
+        "Ashghal, 12 Jan 2019 (Al Rayyan Road tunnel) and project pages (Al Wakra and Al Wukair drainage tunnel, Mesaimeer outfall)",
+        "Qatar Rail via Trade Arabia, 27 Sep 2016, and Doha News, Jun 2015 (machines, Al Bidda, Msheireb station)",
+        "Herrenknecht and Gulf Times, 2014 (machines, depth)",
+        "Tunneling Online (twin tunnels, Msheireb depth)",
+        "Sixense (monitoring in West Bay)",
+        "Mesaimeer outfall surveyors' paper, EasyChair preprint 9729 (steering, 0.200 m)",
+        "Konstantis and Massinas, Qatar University journals (Souq Waqif station)",
+        "Qatar Tribune, 11 Aug 2026 (undersea tunnel testing)"
+      ],
+      "checked": "16 Dec 2026"
     }
   ],
   "coming": [
     {
-      "n": "EP18",
-      "title": "How were Qatar's tunnels dug?",
-      "date": "Mon 28 Dec"
-    },
-    {
       "n": "EP19",
       "title": "Can sand really sing?",
-      "date": "Fri 1 Jan"
+      "date": "Wed 30 Dec"
     },
     {
       "n": "EP20",
       "title": "What's 15 times bigger than Doha?",
+      "date": "Fri 1 Jan"
+    },
+    {
+      "n": "EP21",
+      "title": "Sea cows in the desert",
       "date": "Sat 2 Jan"
     }
   ]
