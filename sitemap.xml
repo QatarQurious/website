@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://qatarqurious.com/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <video:video>
       <video:thumbnail_loc>https://qatarqurious.com/thumbs/ep1.jpg</video:thumbnail_loc>
       <video:title>Where Does Qatar&#x27;s Tap Water Come From?</video:title>
@@ -13,7 +13,7 @@
     <video:video>
       <video:thumbnail_loc>https://qatarqurious.com/thumbs/ep2.jpg</video:thumbnail_loc>
       <video:title>How Does Qatar Keep Cool?</video:title>
-      <video:description>Parts of Qatar are cooled by district cooling: chilled water from central plants piped through buildings in a closed loop. Official figures say it can use 30–40% less energy than conventional air conditioning; 71 plants were running in 2024.</video:description>
+      <video:description>Parts of Qatar are cooled by district cooling: chilled water from central plants piped through buildings in a closed loop. Official figures say it can use 30â40% less energy than conventional air conditioning; 71 plants were running in 2024.</video:description>
       <video:player_loc>https://www.youtube.com/embed/fDsyXvcX5ns</video:player_loc>
       <video:publication_date>2026-11-27T18:30:00+03:00</video:publication_date>
     </video:video>
@@ -128,6 +128,20 @@
       <video:description>A lift ride down through Qatar&#x27;s tunnels: the Metro at twenty metres, cars at twenty-five, Msheireb station at forty, a sewage tunnel at sixty, and one that runs ten kilometres out under the sea. On the roads alone, Ashghal counts a hundred and forty-three tunnels, and the Metro tunnels pass under buildings in places.</video:description>
       <video:player_loc>https://www.youtube.com/embed/upG2dDqP-8c</video:player_loc>
       <video:publication_date>2026-12-28T16:00:09+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/CaftcxDSKNM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Can Sand Really Sing? Qatar&#x27;s Singing Dunes</video:title>
+      <video:description>Sand sliding down a dune can make a deep hum, like the low notes of a cello, and scientists have counted at least forty places in the world where it happens, one of them in Qatar, inland from Mesaieed. The sound comes from the grains rubbing past each other, not from the wind, and scientists still disagree about what sets the note.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/CaftcxDSKNM</video:player_loc>
+      <video:publication_date>2026-12-30T16:00:09+03:00</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/_fTI5iW5bvk/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Qatar&#x27;s 8 Municipalities: the Smallest Has the Most People</video:title>
+      <video:description>Qatar has eight municipalities, and Doha is the smallest: about two percent of the land but forty-three percent of the people, in 2025. Al Sheehaniya, out west, is nearly fifteen times the size of Doha.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/_fTI5iW5bvk</video:player_loc>
+      <video:publication_date>2027-01-01T10:00:35+03:00</video:publication_date>
     </video:video>
   </url>
 </urlset>
